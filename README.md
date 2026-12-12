@@ -10,7 +10,7 @@
 
 - 💻 Junior Software Engineer at **RSB Medtech Solution Private Limited**
 - 🚀 Building backend systems using **Python, FastAPI and PostgreSQL**
-- 🔧 Experienced in developing **70+ REST APIs** for enterprise applications
+- 🔧 Experienced in developing **85+ REST APIs** for enterprise applications during my internship.
 - 🏗️ Working with microservices, Redis and Celery
 - ☁️ Exploring AWS serverless architecture: Lambda, SQS, EventBridge and AWS Batch
 - ☕ Knowledge of Java, Spring Boot and Spring Security
@@ -20,7 +20,7 @@
 ## 🛠️ Tech Stack
 
 ### Backend Development
-Python, FastAPI, Java, Spring Boot, REST APIs, SQLAlchemy
+Python, FastAPI, Java, Spring Boot, REST APIs, SQLAlchemy,Hibernate
 
 ### Database & Caching
 PostgreSQL, MySQL, Redis
